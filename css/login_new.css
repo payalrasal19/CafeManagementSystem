@@ -1,0 +1,95 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #a45a2a, #d7b793);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+    width: 380px;
+    background: #fff6ed;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: fadeIn 0.7s ease;
+}
+
+/* TITLE */
+.title {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #6b3200;
+    font-weight: 700;
+}
+
+.title span {
+    color: #ffba00;
+}
+
+/* FORM BOX */
+.login-box {
+    text-align: left;
+}
+
+.login-box label {
+    font-weight: 600;
+    color: #6b3200;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 2px solid #d8b694;
+    background: #fff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS EFFECT */
+.login-box input:focus {
+    border-color: #ffba00;
+    box-shadow: 0 0 8px rgba(255,186,0,0.7);
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #8B4513;
+    color: white;
+    font-size: 18px;
+    border: 2px solid #ffba00;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Hover animation */
+.login-btn:hover {
+    background: #ffba00;
+    color: #5b2c00;
+    transform: scale(1.05);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

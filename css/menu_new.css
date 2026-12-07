@@ -1,0 +1,169 @@
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/*----------------------------------------------------------------
+    NAVBAR 
+----------------------------------------------------------------*/
+.navbar {
+    background: #8B4513;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo2{
+    width: 120px;
+    height: 80px;
+    border-radius: 20px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 50px;
+    height: 40px;
+}
+
+nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffba00;
+}
+
+.login-btn {
+    padding: 8px 18px;
+    background: #a45a2a;
+    border-radius: 20px;
+    border: 2px solid #ffba00;
+}
+
+/*----------------------------------------------------------------
+    MENU SECTION
+----------------------------------------------------------------*/
+.menu-section {
+    padding: 70px 5%;
+    background: linear-gradient(to right, #a45a2a, #d7b793);
+}
+
+.menu-title {
+    text-align: center;
+    font-size: 50px;
+    color: white;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.menu-title span {
+    color: #ffba00;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background: #fff6ed;
+    padding: 22px;
+    border-radius: 22px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.20);
+    text-align: center;
+    transition: 0.35s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+/* HOVER ANIMATION */
+.menu-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+/* IMAGE WRAPPER */
+.img-box {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+/* IMAGE ZOOM ON HOVER */
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    transition: 0.4s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.15);
+}
+
+/* ITEM NAME */
+.menu-card h3 {
+    font-size: 22px;
+    color: #6b3200;
+    margin-top: 12px;
+}
+
+.menu-card p {
+    color: #7f4f2a;
+    font-size: 15px;
+    margin: 10px 0 18px;
+}
+
+/*----------------------------------------------------------------
+    PRICE + ADD TO CART BUTTON
+----------------------------------------------------------------*/
+.menu-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e28a00;
+}
+
+/* ADD TO CART BUTTON */
+.cart-btn {
+    background: #8B4513;
+    color: #fff;
+    padding: 8px 18px;
+    font-size: 14px;
+    border: 2px solid #ffba00;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover animation */
+.cart-btn:hover {
+    background: #ffba00;
+    color: #5b2c00;
+    transform: scale(1.1);
+}
+
+/*----------------------------------------------------------------
+    FOOTER
+----------------------------------------------------------------*/
+.footer {
+    background: #8B4513;
+    text-align: center;
+    padding: 18px;
+    color: white;
+    margin-top: 30px;
+}
